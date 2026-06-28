@@ -31,6 +31,7 @@ if(ESP_PLATFORM)
         src/fido
         pico-keys-sdk/config/esp32/components/pico-keys-sdk
         pico-keys-sdk/config/esp32/components/tinycbor
+        pico-keys-sdk/config/esp32/components/cjson
     )
     if(ENABLE_PQC)
         list(APPEND EXTRA_COMPONENT_DIRS

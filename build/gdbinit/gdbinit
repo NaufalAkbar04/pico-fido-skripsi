@@ -1,0 +1,2 @@
+source C:/nofal/pico-fido/build/gdbinit/symbols
+source C:/nofal/pico-fido/build/gdbinit/connect

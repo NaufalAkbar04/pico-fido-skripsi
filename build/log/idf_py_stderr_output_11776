@@ -1,0 +1,442 @@
+[0;33m--- Warning: GDB cannot open serial ports accessed as COMx[0m
+[0;33m--- Using \\.\COM20 instead...[0m
+[0;33m--- esp-idf-monitor 1.9.0 on \\.\COM20 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e54: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e54: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e54: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e54: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e54: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e54: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e54: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e54: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e54: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e54: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e54: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3 kB...[0m[0;33m--- Received   4 kB...[0m[0;33m--- Received   5 kB...[0m[0;33m--- Received   6 kB...[0m[0;33m--- Received   7 kB...[0m[0;33m--- Received   8 kB...[0m[0;33m--- Received   9 kB...[0m[0;33m--- Received  10 kB...[0m[0;33m--- Received  11 kB...[0m[0;33m--- Received  12 kB...[0m[0;33m--- Received  13 kB...[0m[0;33m--- Received  14 kB...[0m[0;33m--- Received  15 kB...[0m[0;33m--- Received  16 kB...[0m[0;33m--- Received  17 kB...[0m[0;33m--- Received  18 kB...[0m[0;33m
+--- Core dump finished![0m
+[0m--- 0x40375e52: [0;33mesp_restart_noos[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m163[0m
+[0m--- 0x40375efa: [0;33mpanic_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4037dec5: [0;33mesp_system_abort[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m93[0m
+[0m--- 0x4037f66e: [0;33mvApplicationStackOverflowHook[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m563[0m
+[0m--- 0x40381c13: [0;33mvTaskSwitchContext[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3652[0m
+[0m--- 0x4037f814: [0;33m_frxt_dispatch[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m451[0m
+[0m--- 0x4037f80a: [0;33m_frxt_int_exit[0m[0m at [0;32mC:/esp/v5.2.7/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/portasm.S[0m[0m:[1;31m246[0m
+[0;33m--- Initiating core dump![0m
+[0;33m--- Core dump started (further output muted)[0m
+[0;33m--- Received   1 kB...[0m[0;33m--- Received   2 kB...[0m[0;33m--- Received   3

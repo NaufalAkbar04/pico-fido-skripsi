@@ -1,0 +1,2 @@
+source C:/nofal/pico-fido/build/bootloader/gdbinit/symbols
+source C:/nofal/pico-fido/build/bootloader/gdbinit/connect
