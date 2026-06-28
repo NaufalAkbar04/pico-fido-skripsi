@@ -1,7 +1,7 @@
 {
     "version":            "1.2",
     "project_name":       "pico_fido",
-    "project_version":    "5f18286-dirty",
+    "project_version":    "a6fa912-dirty",
     "project_path":       "C:/nofal/pico-fido",
     "idf_path":           "C:/esp/v5.2.7/esp-idf",
     "build_dir":          "C:/nofal/pico-fido/build",
@@ -730,7 +730,7 @@
             "managed_reqs": [],
             "managed_priv_reqs": [],
             "file": "C:/nofal/pico-fido/build/esp-idf/fido/libfido.a",
-            "sources": [ "C:/nofal/pico-fido/src/fido/fido.c", "C:/nofal/pico-fido/src/fido/files.c", "C:/nofal/pico-fido/src/fido/cmd_register.c", "C:/nofal/pico-fido/src/fido/cmd_authenticate.c", "C:/nofal/pico-fido/src/fido/cmd_version.c", "C:/nofal/pico-fido/src/fido/cbor.c", "C:/nofal/pico-fido/src/fido/cbor_reset.c", "C:/nofal/pico-fido/src/fido/cbor_get_info.c", "C:/nofal/pico-fido/src/fido/cbor_make_credential.c", "C:/nofal/pico-fido/src/fido/known_apps.c", "C:/nofal/pico-fido/src/fido/cbor_client_pin.c", "C:/nofal/pico-fido/src/fido/credential.c", "C:/nofal/pico-fido/src/fido/cbor_get_assertion.c", "C:/nofal/pico-fido/src/fido/cbor_selection.c", "C:/nofal/pico-fido/src/fido/cbor_cred_mgmt.c", "C:/nofal/pico-fido/src/fido/cbor_config.c", "C:/nofal/pico-fido/src/fido/cbor_vendor.c", "C:/nofal/pico-fido/src/fido/cbor_large_blobs.c", "C:/nofal/pico-fido/src/fido/management.c", "C:/nofal/pico-fido/src/fido/defs.c", "C:/nofal/pico-fido/src/fido/oath.c", "C:/nofal/pico-fido/src/fido/otp.c" ],
+            "sources": [ "C:/nofal/pico-fido/src/fido/fido.c", "C:/nofal/pico-fido/src/fido/files.c", "C:/nofal/pico-fido/src/fido/cmd_register.c", "C:/nofal/pico-fido/src/fido/cmd_authenticate.c", "C:/nofal/pico-fido/src/fido/cmd_version.c", "C:/nofal/pico-fido/src/fido/cbor.c", "C:/nofal/pico-fido/src/fido/cbor_reset.c", "C:/nofal/pico-fido/src/fido/cbor_get_info.c", "C:/nofal/pico-fido/src/fido/cbor_make_credential.c", "C:/nofal/pico-fido/src/fido/known_apps.c", "C:/nofal/pico-fido/src/fido/cbor_client_pin.c", "C:/nofal/pico-fido/src/fido/credential.c", "C:/nofal/pico-fido/src/fido/cbor_get_assertion.c", "C:/nofal/pico-fido/src/fido/cbor_selection.c", "C:/nofal/pico-fido/src/fido/cbor_cred_mgmt.c", "C:/nofal/pico-fido/src/fido/cbor_config.c", "C:/nofal/pico-fido/src/fido/cbor_vendor.c", "C:/nofal/pico-fido/src/fido/cbor_large_blobs.c", "C:/nofal/pico-fido/src/fido/management.c", "C:/nofal/pico-fido/src/fido/defs.c", "C:/nofal/pico-fido/src/fido/oled.c", "C:/nofal/pico-fido/src/fido/oath.c", "C:/nofal/pico-fido/src/fido/otp.c" ],
             "include_dirs": [ ".", "C:/nofal/pico-fido/src/fido/../../pico-keys-sdk/src/compat" ]
         },
         "freertos": {

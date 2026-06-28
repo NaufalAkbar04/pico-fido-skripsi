@@ -1,0 +1,63 @@
+[1/5] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\nofal\pico-fido\build\esp-idf\esptool_py && C:\Espressif\tools\python\v5.2.7\venv\Scripts\python.exe C:/esp/v5.2.7/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/nofal/pico-fido/build/partition_table/partition-table.bin C:/nofal/pico-fido/build/pico_fido.bin"
+pico_fido.bin binary size 0xc50c0 bytes. Smallest app partition is 0x100000 bytes. 0x3af40 bytes (23%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\nofal\pico-fido\build\bootloader\esp-idf\esptool_py && C:\Espressif\tools\python\v5.2.7\venv\Scripts\python.exe C:/esp/v5.2.7/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 C:/nofal/pico-fido/build/bootloader/bootloader.bin"
+Bootloader binary size 0x5a40 bytes. 0x25c0 bytes (29%) free.
+[3/5] No install step for 'bootloader'
+[4/5] Completed 'bootloader'
+[4/5] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\esp\v5.2.7\esp-idf\components\esptool_py && C:\Espressif\tools\cmake\3.30.2\bin\cmake.exe -D IDF_PATH=C:/esp/v5.2.7/esp-idf -D SERIAL_TOOL=C:/Espressif/tools/python/v5.2.7/venv/Scripts/python.exe;;C:/esp/v5.2.7/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32s3 -D SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args -D WORKING_DIRECTORY=C:/nofal/pico-fido/build -P C:/esp/v5.2.7/esp-idf/components/esptool_py/run_serial_tool.cmake"
+esptool.py --chip esp32s3 -p COM20 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 4MB 0x0 bootloader/bootloader.bin 0x20000 pico_fido.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.11.0
+Serial port COM20
+Connecting....
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded PSRAM 8MB (AP_3v3)
+Crystal is 40MHz
+MAC: 3c:dc:75:5a:68:38
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00020000 to 0x000e5fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 23104 bytes to 14185...
+Writing at 0x00000000... (100 %)
+Wrote 23104 bytes (14185 compressed) at 0x00000000 in 0.7 seconds (effective 279.2 kbit/s)...
+Hash of data verified.
+Compressed 807104 bytes to 368387...
+Writing at 0x00020000... (4 %)
+Writing at 0x0002c9a8... (8 %)
+Writing at 0x0003c438... (13 %)
+Writing at 0x000467d2... (17 %)
+Writing at 0x0004dbac... (21 %)
+Writing at 0x00054d93... (26 %)
+Writing at 0x0005d0c2... (30 %)
+Writing at 0x0006499c... (34 %)
+Writing at 0x0006da83... (39 %)
+Writing at 0x0007596f... (43 %)
+Writing at 0x0007d343... (47 %)
+Writing at 0x000854c1... (52 %)
+Writing at 0x0008f231... (56 %)
+Writing at 0x00096732... (60 %)
+Writing at 0x0009e82d... (65 %)
+Writing at 0x000a67e1... (69 %)
+Writing at 0x000af556... (73 %)
+Writing at 0x000b76cb... (78 %)
+Writing at 0x000be31e... (82 %)
+Writing at 0x000c74c1... (86 %)
+Writing at 0x000cffe2... (91 %)
+Writing at 0x000d7e50... (95 %)
+Writing at 0x000e0c82... (100 %)
+Wrote 807104 bytes (368387 compressed) at 0x00020000 in 8.7 seconds (effective 738.5 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 117...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (117 compressed) at 0x00008000 in 0.0 seconds (effective 556.8 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

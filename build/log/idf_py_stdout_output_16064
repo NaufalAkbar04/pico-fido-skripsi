@@ -1,0 +1,21 @@
+[1/13] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\nofal\pico-fido\build\bootloader\esp-idf\esptool_py && C:\Espressif\tools\python\v5.2.7\venv\Scripts\python.exe C:/esp/v5.2.7/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 C:/nofal/pico-fido/build/bootloader/bootloader.bin"
+Bootloader binary size 0x5a40 bytes. 0x25c0 bytes (29%) free.
+[2/13] No install step for 'bootloader'
+[3/13] Completed 'bootloader'
+[4/13] Building C object esp-idf/pico-keys-sdk/CMakeFiles/__idf_pico-keys-sdk.dir/__/__/__/__/src/button.c.obj
+[5/13] Building C object esp-idf/pico-keys-sdk/CMakeFiles/__idf_pico-keys-sdk.dir/__/__/__/__/src/usb/usb.c.obj
+[6/13] Building C object esp-idf/pico-keys-sdk/CMakeFiles/__idf_pico-keys-sdk.dir/__/__/__/__/src/main.c.obj
+[7/13] Building C object esp-idf/fido/CMakeFiles/__idf_fido.dir/otp.c.obj
+[8/13] Linking C static library esp-idf\pico-keys-sdk\libpico-keys-sdk.a
+[9/13] Linking C static library esp-idf\fido\libfido.a
+[10/13] Generating ld/sections.ld
+[11/13] Linking CXX executable pico_fido.elf
+[12/13] Generating binary image from built executable
+esptool.py v4.11.0
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+Generated C:/nofal/pico-fido/build/pico_fido.bin
+[13/13] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\nofal\pico-fido\build\esp-idf\esptool_py && C:\Espressif\tools\python\v5.2.7\venv\Scripts\python.exe C:/esp/v5.2.7/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/nofal/pico-fido/build/partition_table/partition-table.bin C:/nofal/pico-fido/build/pico_fido.bin"
+pico_fido.bin binary size 0xc50d0 bytes. Smallest app partition is 0x100000 bytes. 0x3af30 bytes (23%) free.
