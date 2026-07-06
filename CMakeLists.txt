@@ -117,6 +117,7 @@ list(APPEND SOURCES
     ${CMAKE_CURRENT_LIST_DIR}/src/fido/management.c
     ${CMAKE_CURRENT_LIST_DIR}/src/fido/defs.c
     ${CMAKE_CURRENT_LIST_DIR}/src/fido/oled.c
+    ${CMAKE_CURRENT_LIST_DIR}/src/fido/as608.c
 )
 
 if(ENABLE_OATH_APP)

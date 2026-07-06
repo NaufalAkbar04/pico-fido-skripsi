@@ -1,5 +1,5 @@
 /* Driver OLED SSD1306 minimal (I2C) untuk pico-fido di ESP32-S3.
- * Kontribusi orisinal — indikator status layar.
+ * Kontribusi orisinal - indikator status layar.
  * Wiring: SDA=GPIO8, SCL=GPIO9, addr 0x3C (3.3V). */
 #include "oled.h"
 #include <string.h>
@@ -94,6 +94,113 @@ void oled_status(const char *l1, const char *l2, const char *l3) {
     if (l3) oled_text(6, 0, l3);
 }
 
+/* ============ UPGRADE: font besar, garis, ikon, teks tengah ============ */
+
+/* Tulis 1 karakter ukuran 2x (10x14 px) di page..page+1, kolom col. */
+static void putc_2x(uint8_t page, uint8_t col, char c) {
+    if (c >= 'a' && c <= 'z') c -= 32;
+    if (c < 0x20 || c > 0x5A) c = 0x20;
+    const uint8_t *g = &FONT[(c - 0x20) * 5];
+    uint8_t top[12], bot[12];
+    for (int i = 0; i < 5; i++) {
+        uint8_t b = g[i];
+        uint8_t t = 0, d = 0;
+        for (int k = 0; k < 4; k++) if (b & (1 << k)) t |= (3 << (k * 2));
+        for (int k = 4; k < 7; k++) if (b & (1 << k)) d |= (3 << ((k - 4) * 2));
+        top[i*2] = t; top[i*2+1] = t;
+        bot[i*2] = d; bot[i*2+1] = d;
+    }
+    top[10] = top[11] = 0;
+    bot[10] = bot[11] = 0;
+    set_pos(page, col);     dat(top, 12);
+    set_pos(page + 1, col); dat(bot, 12);
+}
+
+void oled_text_2x(uint8_t page, uint8_t col, const char *s) {
+    for (; *s && col < 116; s++) {
+        putc_2x(page, col, *s);
+        col += 12;
+    }
+}
+
+void oled_text_center(uint8_t page, const char *s) {
+    int len = strlen(s);
+    int w = len * 6;
+    int col = (128 - w) / 2;
+    if (col < 0) col = 0;
+    oled_text(page, (uint8_t)col, s);
+}
+
+void oled_text_2x_center(uint8_t page, const char *s) {
+    int len = strlen(s);
+    int w = len * 12;
+    int col = (128 - w) / 2;
+    if (col < 0) col = 0;
+    oled_text_2x(page, (uint8_t)col, s);
+}
+
+void oled_hline(uint8_t page) {
+    uint8_t line[128];
+    memset(line, 0x01, 128);
+    set_pos(page, 0);
+    dat(line, 128);
+}
+
+/* Ikon gembok KECIL (12x16) di page..page+1, kolom col */
+void oled_icon_lock(uint8_t page, uint8_t col) {
+    uint8_t top[12] = {0x00,0xE0,0x10,0x08,0x08,0x08,0x08,0x08,0x10,0xE0,0x00,0x00};
+    uint8_t bot[12] = {0x00,0x7F,0x7F,0x7F,0x7F,0x7F,0x7F,0x7F,0x7F,0x7F,0x00,0x00};
+    set_pos(page, col);     dat(top, 12);
+    set_pos(page + 1, col); dat(bot, 12);
+}
+
+/* Ikon gembok BESAR (32x32) mulai start_page, ketengah (kolom 48-79) */
+void oled_icon_lock_big(uint8_t start_page) {
+    static const uint8_t p0[32] = {0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x80,0xC0,0xC0,0xC0,0xC0,0xE0,0xC0,0xC0,0xC0,0xC0,0x80,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00};
+    static const uint8_t p1[32] = {0x00,0x00,0x00,0x00,0x00,0x00,0x00,0xC0,0xFC,0xFE,0xFF,0x87,0x83,0x81,0x81,0x81,0x81,0x81,0x81,0x81,0x83,0x87,0xFF,0xFE,0xFC,0xC0,0x00,0x00,0x00,0x00,0x00,0x00};
+    static const uint8_t p2[32] = {0x00,0x00,0x00,0x00,0xFC,0xFF,0xFF,0xFF,0xFF,0xFF,0xFF,0xFF,0xFF,0xFF,0xDF,0x0F,0x07,0x0F,0xDF,0xFF,0xFF,0xFF,0xFF,0xFF,0xFF,0xFF,0xFF,0xFC,0x00,0x00,0x00,0x00};
+    static const uint8_t p3[32] = {0x00,0x00,0x00,0x00,0x0F,0x3F,0x3F,0x7F,0x7F,0x7F,0x7F,0x7F,0x7F,0x7F,0x7F,0x78,0x78,0x78,0x7F,0x7F,0x7F,0x7F,0x7F,0x7F,0x7F,0x3F,0x3F,0x0F,0x00,0x00,0x00,0x00};
+    const uint8_t col = 48;
+    set_pos(start_page + 0, col); dat(p0, 32);
+    set_pos(start_page + 1, col); dat(p1, 32);
+    set_pos(start_page + 2, col); dat(p2, 32);
+    set_pos(start_page + 3, col); dat(p3, 32);
+}
+
+/* Pesan 2 baris ketengah (mis. TEMPEL JARI, TERVERIFIKASI, DITOLAK) */
+void oled_pesan(const char *l1, const char *l2) {
+    if (!g_init) return;
+    oled_clear();
+    if (l1) oled_text_center(3, l1);
+    if (l2 && l2[0]) oled_text_center(5, l2);
+}
+
+/* Layar IDLE: gembok besar di tengah + "KEY ACTIVE" di bawah */
+void oled_layar_idle(void) {
+    if (!g_init) return;
+    oled_clear();
+    oled_icon_lock_big(1);            /* gembok besar pages 1-4 */
+    oled_text_center(6, "KEY ACTIVE");
+}
+
+/* Layar LOGIN: gembok besar + "TEKAN TOMBOL" (tanpa jam) */
+void oled_layar_login(void) {
+    if (!g_init) return;
+    oled_clear();
+    oled_icon_lock_big(1);            /* gembok besar pages 1-4 */
+    oled_text_center(6, "TEKAN TOMBOL");
+}
+
+/* Layar ENROLL yang jelas: judul besar + instruksi + langkah.
+ * baris_besar = teks utama (font 2x), instruksi = keterangan kecil. */
+void oled_enroll_step(const char *baris_besar, const char *instruksi) {
+    if (!g_init) return;
+    oled_clear();
+    oled_text_2x_center(1, baris_besar);   /* teks BESAR di atas (pages 1-2) */
+    oled_hline(4);
+    if (instruksi) oled_text_center(6, instruksi);
+}
+
 void oled_init(void) {
     if (g_init) return;
     i2c_config_t cfg = {
@@ -105,7 +212,7 @@ void oled_init(void) {
         .master.clk_speed = OLED_FREQ,
     };
     i2c_param_config(OLED_PORT, &cfg);
-    i2c_driver_install(OLED_PORT, I2C_MODE_MASTER, 0, 0, 0); /* abaikan jika sudah terpasang */
+    i2c_driver_install(OLED_PORT, I2C_MODE_MASTER, 0, 0, 0);
 
     static const uint8_t seq[] = {
         0xAE, 0x20,0x02, 0xB0, 0xC8, 0x00,0x10, 0x40,

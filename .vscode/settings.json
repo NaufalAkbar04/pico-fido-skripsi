@@ -1,0 +1,5 @@
+{
+    "idf.currentSetup": "C:\\esp\\v5.2.7\\esp-idf",
+    "idf.portWin": "COM20",
+    "idf.flashType": "JTAG"
+}
