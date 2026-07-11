@@ -14,5 +14,6 @@ void oled_icon_lock_big(uint8_t start_page);
 void oled_pesan(const char *l1, const char *l2);
 void oled_layar_idle(void);
 void oled_layar_login(void);
+void oled_layar_konfirmasi(const char *domain);
 void oled_enroll_step(const char *baris_besar, const char *instruksi);
 #endif

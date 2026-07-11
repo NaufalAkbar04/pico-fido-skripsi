@@ -1,5 +1,6 @@
 {
-    "idf.currentSetup": "C:\\esp\\v5.2.7\\esp-idf",
-    "idf.portWin": "COM20",
-    "idf.flashType": "JTAG"
+    "idf.currentSetup": "C:\\esp-idf\\.espressif\\v5.2.7\\esp-idf",
+    "idf.portWin": "COM11",
+    "idf.flashType": "JTAG",
+    "idf.customExtraVars": {}
 }

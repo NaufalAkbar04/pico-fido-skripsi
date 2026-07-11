@@ -54,6 +54,7 @@ extern bool   as608_init(void);
 extern int    as608_template_count(void);
 extern bool   as608_enroll_ui(uint16_t id);
 extern bool   as608_empty(void);
+extern int    as608_verify(void);
 
 app_t apps[16];
 uint8_t num_apps = 0;
@@ -216,15 +217,63 @@ int main(void) {
             vTaskDelay(pdMS_TO_TICKS(50));
         }
     }
-    if (!mau_daftar && as608_template_count() == 0) {
+
+    int jml_template = as608_template_count();
+    if (!mau_daftar && jml_template == 0) {
         mau_daftar = true;                             /* sensor kosong -> auto daftar */
     }
+
     if (mau_daftar) {
-        oled_pesan("DAFTAR JARI", "hapus lama...");
-        vTaskDelay(pdMS_TO_TICKS(800));
-        as608_empty();                 /* hapus semua jari lama */
-        as608_enroll_ui(1);            /* daftar jari baru ke ID 1 (panduan OLED) */
-        vTaskDelay(pdMS_TO_TICKS(2500));
+        /* ====== BIOMETRIC GATE untuk enrollment ======
+         * Prinsip: otorisasi mengubah daftar biometrik harus >= otorisasi
+         * penggunaannya. Pendaftaran sidik jari baru hanya diizinkan bila:
+         *  (a) perangkat masih kosong (commissioning oleh pemilik pertama), ATAU
+         *  (b) pemilik terverifikasi dengan sidik jari yang SUDAH terdaftar.
+         * Ini menutup celah pendaftaran oleh pihak tak berwenang pada
+         * perangkat yang hilang/dicuri, selaras semangat CTAP2.1 bahwa
+         * manajemen biometrik harus terotorisasi. */
+        bool boleh_daftar = false;
+
+        if (jml_template == 0) {
+            /* (a) Commissioning: perangkat kosong, belum ada yang dilindungi */
+            oled_pesan("DAFTAR PERTAMA", "jari pemilik");
+            vTaskDelay(pdMS_TO_TICKS(1200));
+            boleh_daftar = true;
+        } else {
+            /* (b) Sudah ada pemilik: WAJIB verifikasi sidik jari lama dulu */
+            oled_pesan("VERIFIKASI", "tempel jari lama");
+            vTaskDelay(pdMS_TO_TICKS(800));
+
+            /* beri beberapa kali kesempatan dalam ~10 detik */
+            for (int det = 10; det >= 1 && !boleh_daftar; det--) {
+                char sisa[24];
+                snprintf(sisa, sizeof(sisa), "sisa %d dtk", det);
+                oled_pesan("TEMPEL JARI LAMA", sisa);
+                for (int i = 0; i < 20; i++) {         /* poll ~1 detik */
+                    int r = as608_verify();
+                    if (r >= 0) { boleh_daftar = true; break; }  /* cocok */
+                    if (r == -2) { break; }            /* terbaca tapi tak cocok -> ulang detik */
+                    vTaskDelay(pdMS_TO_TICKS(50));
+                }
+            }
+
+            if (boleh_daftar) {
+                oled_pesan("TERVERIFIKASI", "pemilik sah");
+                vTaskDelay(pdMS_TO_TICKS(1200));
+            } else {
+                /* Gerbang gagal: TIDAK menghapus, TIDAK mendaftar apa pun */
+                oled_pesan("DITOLAK", "bukan pemilik");
+                vTaskDelay(pdMS_TO_TICKS(2000));
+            }
+        }
+
+        if (boleh_daftar) {
+            oled_pesan("DAFTAR JARI", "siapkan jari...");
+            vTaskDelay(pdMS_TO_TICKS(800));
+            as608_empty();                 /* hapus template lama (sudah terotorisasi) */
+            as608_enroll_ui(1);            /* daftar jari baru ke ID 1 (panduan OLED) */
+            vTaskDelay(pdMS_TO_TICKS(2500));
+        }
     }
 
     /* --- Splash boot bersih, lalu masuk idle --- */

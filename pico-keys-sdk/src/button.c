@@ -39,6 +39,8 @@ extern void execute_tasks(void);
 extern void oled_pesan(const char *l1, const char *l2);
 extern void oled_layar_idle(void);
 extern void oled_layar_login(void);
+extern void oled_layar_konfirmasi(const char *domain);
+extern char g_wysiwys_rpid[];
 extern void oled_enroll_step(const char *baris_besar, const char *instruksi);
 extern int  as608_verify(void);
 #endif
@@ -107,6 +109,15 @@ int button_wait(void) {
 
     /* --- OLED: layar login (gembok + "TEKAN TOMBOL") --- */
 #ifdef ESP_PLATFORM
+    /* What You See Is What You Sign: tampilkan domain tujuan lebih dulu,
+     * beri jeda agar pengguna memverifikasi SEBELUM menyetujui. */
+    if (g_wysiwys_rpid[0] != '\0') {
+        oled_layar_konfirmasi(g_wysiwys_rpid);
+        for (int i = 0; i < 30; i++) {   /* ~3 detik, tetap layani USB */
+            execute_tasks();
+            vTaskDelay(pdMS_TO_TICKS(100));
+        }
+    }
     oled_layar_login();
 #endif
 

@@ -191,6 +191,23 @@ void oled_layar_login(void) {
     oled_text_center(6, "TEKAN TOMBOL");
 }
 
+/* Layar KONFIRMASI TRANSAKSI (What You See Is What You Sign):
+ * menampilkan domain (relying party) yang meminta autentikasi, agar
+ * pengguna memverifikasi tujuan SEBELUM menyetujui dengan sidik jari.
+ * domain = string rp_id (mis. "github.com"). */
+void oled_layar_konfirmasi(const char *domain) {
+    if (!g_init) return;
+    oled_clear();
+    oled_text_center(0, "KONFIRMASI LOGIN");
+    oled_hline(2);
+    if (domain && domain[0]) {
+        oled_text_center(4, domain);   /* tampilkan domain tujuan */
+    } else {
+        oled_text_center(4, "(tanpa domain)");
+    }
+    oled_text_center(7, "verifikasi tujuan");
+}
+
 /* Layar ENROLL yang jelas: judul besar + instruksi + langkah.
  * baris_besar = teks utama (font 2x), instruksi = keterangan kecil. */
 void oled_enroll_step(const char *baris_besar, const char *instruksi) {

@@ -34,6 +34,10 @@
 int cbor_get_assertion(const uint8_t *data, size_t len, bool next);
 extern char *rp_id, *user_name, *display_name;
 
+/* Buffer global null-terminated berisi domain (rpId) transaksi berjalan,
+ * untuk ditampilkan di OLED (What You See Is What You Sign). */
+char g_wysiwys_rpid[64] = {0};
+
 bool residentx = false;
 Credential credsx[MAX_CREDENTIAL_COUNT_IN_LIST] = { 0 };
 uint8_t credentialCounter = 1;
@@ -209,6 +213,21 @@ int cbor_get_assertion(const uint8_t *data, size_t len, bool next) {
     rp_id = rpId.data;
     user_name = NULL;
     display_name = NULL;
+
+    /* --- What You See Is What You Sign (transparansi transaksi) ---
+     * Salin rpId (domain relying party) ke buffer global null-terminated
+     * agar aman ditampilkan di OLED sebelum verifikasi pengguna. rpId.data
+     * berasal dari CBOR dan tidak dijamin diakhiri null. */
+    {
+        size_t n = rpId.len;
+        if (n > sizeof(g_wysiwys_rpid) - 1) {
+            n = sizeof(g_wysiwys_rpid) - 1;
+        }
+        if (rpId.data != NULL && n > 0) {
+            memcpy(g_wysiwys_rpid, rpId.data, n);
+        }
+        g_wysiwys_rpid[n] = '\0';
+    }
 
     uint8_t flags = 0;
     uint8_t rp_id_hash[32] = {0};
